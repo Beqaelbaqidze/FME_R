@@ -1,0 +1,29 @@
+# Conda environment
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Logs
+*.log
+*.txt
+!README.txt
+
+# Project configs (contain local paths)
+project_config.json
+PROJECTS/*/config.json
+
+# FME outputs
+*.gdb/
+output.gdb/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
