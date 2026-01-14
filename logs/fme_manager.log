@@ -1,0 +1,301 @@
+[2026-01-14 08:59:48] [INFO] New project added: MERIA
+[2026-01-14 09:00:28] [INFO] Creating scheduled task: MERIA_Schedule
+[2026-01-14 09:00:28] [ERROR] Failed to create task: ERROR: Invalid starttime value.
+
+[2026-01-14 09:02:17] [INFO] Creating scheduled task: MERIA_Schedule
+[2026-01-14 09:02:17] [INFO] [SUCCESS] Scheduled task created: MERIA_Schedule
+[2026-01-14 09:02:59] [INFO] [MERIA] Starting workflow for project: MERIA
+[2026-01-14 09:02:59] [INFO] [MERIA] Step 1: Running FME Workspace
+[2026-01-14 09:02:59] [INFO] [MERIA] Starting FME workspace: MERIA.fmw
+[2026-01-14 09:09:42] [INFO] [MERIA] Starting workflow for project: MERIA
+[2026-01-14 09:09:42] [INFO] [MERIA] Step 1: Running FME Workspace
+[2026-01-14 09:09:42] [INFO] [MERIA] Starting FME workspace: MERIA.fmw
+[2026-01-14 09:10:01] [INFO] [MERIA] [SUCCESS] FME workspace completed successfully: MERIA.fmw
+[2026-01-14 09:10:01] [INFO] [MERIA] Step 2: Converting GDB to FileGDB 9.3
+[2026-01-14 09:10:01] [INFO] [MERIA] Converting GDB to 9.3 format: MERIA_20260114_090942_93.gdb
+[2026-01-14 09:10:01] [INFO] [MERIA] Using ArcMap Python: C:\Python27\ArcGIS10.1\python.exe
+[2026-01-14 09:10:01] [INFO] [MERIA] Converting to FileGDB 9.3 with ArcPy...
+[2026-01-14 09:10:13] [INFO] [MERIA] [ArcPy] Starting ArcPy conversion...
+[2026-01-14 09:10:13] [INFO] [MERIA] [ArcPy] Input: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA\output.gdb
+[2026-01-14 09:10:13] [INFO] [MERIA] [ArcPy] Output: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA\MERIA_20260114_090942_93.gdb
+[2026-01-14 09:10:13] [INFO] [MERIA] [ArcPy] Creating FileGDB 9.3...
+[2026-01-14 09:10:13] [INFO] [MERIA] [ArcPy] Copying feature class: NAPR_MUN_SYNC_GDATAS
+[2026-01-14 09:10:13] [INFO] [MERIA] [ArcPy] SUCCESS: GDB converted to 9.3 format
+[2026-01-14 09:10:13] [INFO] [MERIA] [SUCCESS] GDB converted to 9.3: MERIA_20260114_090942_93.gdb
+[2026-01-14 09:10:13] [INFO] [MERIA] Step 3: Creating index file
+[2026-01-14 09:10:13] [INFO] [MERIA] Creating index file: MERIA_20260114_090942_93.txt
+[2026-01-14 09:10:13] [INFO] [MERIA] [SUCCESS] Index file created: MERIA_20260114_090942_93.txt
+[2026-01-14 09:10:13] [INFO] [MERIA] Step 4: Copying to destination
+[2026-01-14 09:10:13] [INFO] [MERIA] Copying GDB: MERIA_20260114_090942_93.gdb
+[2026-01-14 09:10:15] [INFO] [MERIA] [SUCCESS] GDB copied successfully: MERIA_20260114_090942_93.gdb
+[2026-01-14 09:10:15] [INFO] [MERIA] Copying file: MERIA_20260114_090942_93.txt
+[2026-01-14 09:10:15] [INFO] [MERIA] [SUCCESS] File copied: MERIA_20260114_090942_93.txt
+[2026-01-14 09:10:15] [INFO] [MERIA] Step 5: Deleting original output.gdb
+[2026-01-14 09:10:15] [INFO] [MERIA] Deleting GDB: output.gdb
+[2026-01-14 09:10:15] [INFO] [MERIA] [SUCCESS] Deleted GDB: output.gdb
+[2026-01-14 09:10:15] [INFO] [MERIA] Step 6: Cleaning up old data
+[2026-01-14 09:10:15] [INFO] [MERIA] Cleaning up data older than 2 days in: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA
+[2026-01-14 09:10:15] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 09:10:15] [INFO] [MERIA] Cleaning up data older than 2 days in: \\fs-01.napr.local\regionebi\melano\!!MERIA
+[2026-01-14 09:10:15] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 09:10:15] [INFO] [MERIA] [SUCCESS] Workflow completed successfully for project: MERIA
+[2026-01-14 09:11:43] [INFO] [MERIA] [DRY RUN] Cleaning up data older than 2 days in: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA
+[2026-01-14 09:11:43] [INFO] [MERIA] [SUCCESS] Cleanup complete. Would delete 0 items
+[2026-01-14 09:11:43] [INFO] [MERIA] [DRY RUN] Cleaning up data older than 2 days in: \\fs-01.napr.local\regionebi\melano\!!MERIA
+[2026-01-14 09:11:43] [INFO] [MERIA] [SUCCESS] Cleanup complete. Would delete 0 items
+[2026-01-14 09:11:45] [INFO] [MERIA] Cleaning up data older than 2 days in: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA
+[2026-01-14 09:11:45] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 09:11:45] [INFO] [MERIA] Cleaning up data older than 2 days in: \\fs-01.napr.local\regionebi\melano\!!MERIA
+[2026-01-14 09:11:45] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 09:19:16] [INFO] Deleting scheduled task: MERIA_Schedule
+[2026-01-14 09:19:16] [INFO] [SUCCESS] Scheduled task deleted: MERIA_Schedule
+[2026-01-14 09:21:24] [INFO] Creating scheduled task: MERIA_Schedule
+[2026-01-14 09:21:24] [INFO]   Every 15 minutes from 9:00 to 11:00
+[2026-01-14 09:21:24] [INFO] [SUCCESS] Scheduled task created: MERIA_Schedule
+[2026-01-14 09:30:02] [INFO] [MERIA] Starting workflow for project: MERIA
+[2026-01-14 09:30:02] [INFO] [MERIA] Step 1: Running FME Workspace
+[2026-01-14 09:30:02] [INFO] [MERIA] Starting FME workspace: MERIA.fmw
+[2026-01-14 09:30:22] [INFO] [MERIA] [SUCCESS] FME workspace completed successfully: MERIA.fmw
+[2026-01-14 09:30:22] [INFO] [MERIA] Step 2: Converting GDB to FileGDB 9.3
+[2026-01-14 09:30:22] [INFO] [MERIA] Converting GDB to 9.3 format: MERIA_2026_01_14_09_30_93.gdb
+[2026-01-14 09:30:22] [INFO] [MERIA] Using ArcMap Python: C:\Python27\ArcGIS10.1\python.exe
+[2026-01-14 09:30:22] [INFO] [MERIA] Converting to FileGDB 9.3 with ArcPy...
+[2026-01-14 09:30:33] [INFO] [MERIA] [ArcPy] Starting ArcPy conversion...
+[2026-01-14 09:30:33] [INFO] [MERIA] [ArcPy] Input: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA\output.gdb
+[2026-01-14 09:30:33] [INFO] [MERIA] [ArcPy] Output: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA\MERIA_2026_01_14_09_30_93.gdb
+[2026-01-14 09:30:33] [INFO] [MERIA] [ArcPy] Creating FileGDB 9.3...
+[2026-01-14 09:30:33] [INFO] [MERIA] [ArcPy] Copying feature class: NAPR_MUN_SYNC_GDATAS
+[2026-01-14 09:30:33] [INFO] [MERIA] [ArcPy] SUCCESS: GDB converted to 9.3 format
+[2026-01-14 09:30:33] [INFO] [MERIA] [SUCCESS] GDB converted to 9.3: MERIA_2026_01_14_09_30_93.gdb
+[2026-01-14 09:30:33] [INFO] [MERIA] Step 3: Creating index file
+[2026-01-14 09:30:33] [INFO] [MERIA] Creating index file: created_93_database.txt
+[2026-01-14 09:30:33] [INFO] [MERIA] [SUCCESS] Index file created: created_93_database.txt
+[2026-01-14 09:30:33] [INFO] [MERIA] Step 4: Copying to destination
+[2026-01-14 09:30:33] [INFO] [MERIA] Copying GDB: MERIA_2026_01_14_09_30_93.gdb
+[2026-01-14 09:30:34] [INFO] [MERIA] [SUCCESS] GDB copied successfully: MERIA_2026_01_14_09_30_93.gdb
+[2026-01-14 09:30:34] [INFO] [MERIA] Copying file: created_93_database.txt
+[2026-01-14 09:30:34] [INFO] [MERIA] [SUCCESS] File copied: created_93_database.txt
+[2026-01-14 09:30:34] [INFO] [MERIA] Step 5: Deleting original output.gdb
+[2026-01-14 09:30:34] [INFO] [MERIA] Deleting GDB: output.gdb
+[2026-01-14 09:30:34] [INFO] [MERIA] [SUCCESS] Deleted GDB: output.gdb
+[2026-01-14 09:30:34] [INFO] [MERIA] Step 6: Cleaning up old data
+[2026-01-14 09:30:34] [INFO] [MERIA] Cleaning up data older than 2 days in: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA
+[2026-01-14 09:30:34] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 09:30:34] [INFO] [MERIA] Cleaning up data older than 2 days in: \\fs-01.napr.local\regionebi\melano\!!MERIA
+[2026-01-14 09:30:34] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 09:30:34] [INFO] [MERIA] [SUCCESS] Workflow completed successfully for project: MERIA
+[2026-01-14 09:31:36] [INFO] [MERIA] Starting workflow for project: MERIA
+[2026-01-14 09:31:36] [INFO] [MERIA] Step 1: Running FME Workspace
+[2026-01-14 09:31:36] [INFO] [MERIA] Starting FME workspace: MERIA.fmw
+[2026-01-14 09:31:56] [INFO] [MERIA] [SUCCESS] FME workspace completed successfully: MERIA.fmw
+[2026-01-14 09:31:56] [INFO] [MERIA] Step 2: Converting GDB to FileGDB 9.3
+[2026-01-14 09:31:56] [INFO] [MERIA] Converting GDB to 9.3 format: MERIA_2026_01_14_09_31_93.gdb
+[2026-01-14 09:31:56] [INFO] [MERIA] Using ArcMap Python: C:\Python27\ArcGIS10.1\python.exe
+[2026-01-14 09:31:56] [INFO] [MERIA] Converting to FileGDB 9.3 with ArcPy...
+[2026-01-14 09:32:06] [INFO] [MERIA] [ArcPy] Starting ArcPy conversion...
+[2026-01-14 09:32:06] [INFO] [MERIA] [ArcPy] Input: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA\output.gdb
+[2026-01-14 09:32:06] [INFO] [MERIA] [ArcPy] Output: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA\MERIA_2026_01_14_09_31_93.gdb
+[2026-01-14 09:32:06] [INFO] [MERIA] [ArcPy] Creating FileGDB 9.3...
+[2026-01-14 09:32:06] [INFO] [MERIA] [ArcPy] Copying feature class: NAPR_MUN_SYNC_GDATAS
+[2026-01-14 09:32:06] [INFO] [MERIA] [ArcPy] SUCCESS: GDB converted to 9.3 format
+[2026-01-14 09:32:06] [INFO] [MERIA] [SUCCESS] GDB converted to 9.3: MERIA_2026_01_14_09_31_93.gdb
+[2026-01-14 09:32:06] [INFO] [MERIA] Step 3: Creating index file
+[2026-01-14 09:32:06] [INFO] [MERIA] Creating index file: created_93_database.txt
+[2026-01-14 09:32:06] [INFO] [MERIA] [SUCCESS] Index file created: created_93_database.txt
+[2026-01-14 09:32:06] [INFO] [MERIA] Step 4: Copying to destination
+[2026-01-14 09:32:06] [INFO] [MERIA] Copying GDB: MERIA_2026_01_14_09_31_93.gdb
+[2026-01-14 09:32:07] [INFO] [MERIA] [SUCCESS] GDB copied successfully: MERIA_2026_01_14_09_31_93.gdb
+[2026-01-14 09:32:07] [INFO] [MERIA] Copying file: created_93_database.txt
+[2026-01-14 09:32:07] [INFO] [MERIA] [SUCCESS] File copied: created_93_database.txt
+[2026-01-14 09:32:07] [INFO] [MERIA] Step 5: Deleting original output.gdb
+[2026-01-14 09:32:07] [INFO] [MERIA] Deleting GDB: output.gdb
+[2026-01-14 09:32:07] [INFO] [MERIA] [SUCCESS] Deleted GDB: output.gdb
+[2026-01-14 09:32:07] [INFO] [MERIA] Step 6: Cleaning up old data
+[2026-01-14 09:32:07] [INFO] [MERIA] Cleaning up data older than 2 days in: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA
+[2026-01-14 09:32:07] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 09:32:07] [INFO] [MERIA] Cleaning up data older than 2 days in: \\fs-01.napr.local\regionebi\melano\!!MERIA
+[2026-01-14 09:32:07] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 09:32:07] [INFO] [MERIA] [SUCCESS] Workflow completed successfully for project: MERIA
+[2026-01-14 09:45:02] [INFO] [MERIA] Starting workflow for project: MERIA
+[2026-01-14 09:45:02] [INFO] [MERIA] Step 1: Running FME Workspace
+[2026-01-14 09:45:02] [INFO] [MERIA] Starting FME workspace: MERIA.fmw
+[2026-01-14 09:45:21] [INFO] [MERIA] [SUCCESS] FME workspace completed successfully: MERIA.fmw
+[2026-01-14 09:45:21] [INFO] [MERIA] Step 2: Converting GDB to FileGDB 9.3
+[2026-01-14 09:45:21] [INFO] [MERIA] Converting GDB to 9.3 format: MERIA_2026_01_14_09_45_93.gdb
+[2026-01-14 09:45:21] [INFO] [MERIA] Using ArcMap Python: C:\Python27\ArcGIS10.1\python.exe
+[2026-01-14 09:45:21] [INFO] [MERIA] Converting to FileGDB 9.3 with ArcPy...
+[2026-01-14 09:45:32] [INFO] [MERIA] [ArcPy] Starting ArcPy conversion...
+[2026-01-14 09:45:32] [INFO] [MERIA] [ArcPy] Input: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA\output.gdb
+[2026-01-14 09:45:32] [INFO] [MERIA] [ArcPy] Output: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA\MERIA_2026_01_14_09_45_93.gdb
+[2026-01-14 09:45:32] [INFO] [MERIA] [ArcPy] Creating FileGDB 9.3...
+[2026-01-14 09:45:32] [INFO] [MERIA] [ArcPy] Copying feature class: NAPR_MUN_SYNC_GDATAS
+[2026-01-14 09:45:32] [INFO] [MERIA] [ArcPy] SUCCESS: GDB converted to 9.3 format
+[2026-01-14 09:45:32] [INFO] [MERIA] [SUCCESS] GDB converted to 9.3: MERIA_2026_01_14_09_45_93.gdb
+[2026-01-14 09:45:32] [INFO] [MERIA] Step 3: Creating index file
+[2026-01-14 09:45:32] [INFO] [MERIA] Creating index file: created_93_database.txt
+[2026-01-14 09:45:32] [INFO] [MERIA] [SUCCESS] Index file created: created_93_database.txt
+[2026-01-14 09:45:32] [INFO] [MERIA] Step 4: Copying to destination
+[2026-01-14 09:45:32] [INFO] [MERIA] Copying GDB: MERIA_2026_01_14_09_45_93.gdb
+[2026-01-14 09:45:32] [INFO] [MERIA] [SUCCESS] GDB copied successfully: MERIA_2026_01_14_09_45_93.gdb
+[2026-01-14 09:45:32] [INFO] [MERIA] Copying file: created_93_database.txt
+[2026-01-14 09:45:33] [INFO] [MERIA] [SUCCESS] File copied: created_93_database.txt
+[2026-01-14 09:45:33] [INFO] [MERIA] Step 5: Deleting original output.gdb
+[2026-01-14 09:45:33] [INFO] [MERIA] Deleting GDB: output.gdb
+[2026-01-14 09:45:33] [INFO] [MERIA] [SUCCESS] Deleted GDB: output.gdb
+[2026-01-14 09:45:33] [INFO] [MERIA] Step 6: Cleaning up old data
+[2026-01-14 09:45:33] [INFO] [MERIA] Cleaning up data older than 2 days in: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA
+[2026-01-14 09:45:33] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 09:45:33] [INFO] [MERIA] Cleaning up data older than 2 days in: \\fs-01.napr.local\regionebi\melano\!!MERIA
+[2026-01-14 09:45:33] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 09:45:33] [INFO] [MERIA] [SUCCESS] Workflow completed successfully for project: MERIA
+[2026-01-14 10:00:02] [INFO] [MERIA] Starting workflow for project: MERIA
+[2026-01-14 10:00:02] [INFO] [MERIA] Step 1: Running FME Workspace
+[2026-01-14 10:00:02] [INFO] [MERIA] Starting FME workspace: MERIA.fmw
+[2026-01-14 10:00:30] [INFO] [MERIA] [SUCCESS] FME workspace completed successfully: MERIA.fmw
+[2026-01-14 10:00:30] [INFO] [MERIA] Step 2: Converting GDB to FileGDB 9.3
+[2026-01-14 10:00:30] [INFO] [MERIA] Converting GDB to 9.3 format: MERIA_2026_01_14_10_00_93.gdb
+[2026-01-14 10:00:30] [INFO] [MERIA] Using ArcMap Python: C:\Python27\ArcGIS10.1\python.exe
+[2026-01-14 10:00:30] [INFO] [MERIA] Converting to FileGDB 9.3 with ArcPy...
+[2026-01-14 10:00:40] [INFO] [MERIA] [ArcPy] Starting ArcPy conversion...
+[2026-01-14 10:00:40] [INFO] [MERIA] [ArcPy] Input: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA\output.gdb
+[2026-01-14 10:00:40] [INFO] [MERIA] [ArcPy] Output: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA\MERIA_2026_01_14_10_00_93.gdb
+[2026-01-14 10:00:40] [INFO] [MERIA] [ArcPy] Creating FileGDB 9.3...
+[2026-01-14 10:00:40] [INFO] [MERIA] [ArcPy] Copying feature class: NAPR_MUN_SYNC_GDATAS
+[2026-01-14 10:00:40] [INFO] [MERIA] [ArcPy] SUCCESS: GDB converted to 9.3 format
+[2026-01-14 10:00:40] [INFO] [MERIA] [SUCCESS] GDB converted to 9.3: MERIA_2026_01_14_10_00_93.gdb
+[2026-01-14 10:00:40] [INFO] [MERIA] Step 3: Creating index file
+[2026-01-14 10:00:40] [INFO] [MERIA] Creating index file: created_93_database.txt
+[2026-01-14 10:00:40] [INFO] [MERIA] [SUCCESS] Index file created: created_93_database.txt
+[2026-01-14 10:00:40] [INFO] [MERIA] Step 4: Copying to destination
+[2026-01-14 10:00:40] [INFO] [MERIA] Copying GDB: MERIA_2026_01_14_10_00_93.gdb
+[2026-01-14 10:00:41] [INFO] [MERIA] [SUCCESS] GDB copied successfully: MERIA_2026_01_14_10_00_93.gdb
+[2026-01-14 10:00:41] [INFO] [MERIA] Copying file: created_93_database.txt
+[2026-01-14 10:00:41] [INFO] [MERIA] [SUCCESS] File copied: created_93_database.txt
+[2026-01-14 10:00:41] [INFO] [MERIA] Step 5: Deleting original output.gdb
+[2026-01-14 10:00:41] [INFO] [MERIA] Deleting GDB: output.gdb
+[2026-01-14 10:00:41] [INFO] [MERIA] [SUCCESS] Deleted GDB: output.gdb
+[2026-01-14 10:00:41] [INFO] [MERIA] Step 6: Cleaning up old data
+[2026-01-14 10:00:41] [INFO] [MERIA] Cleaning up data older than 2 days in: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA
+[2026-01-14 10:00:41] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 10:00:41] [INFO] [MERIA] Cleaning up data older than 2 days in: \\fs-01.napr.local\regionebi\melano\!!MERIA
+[2026-01-14 10:00:41] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 10:00:41] [INFO] [MERIA] [SUCCESS] Workflow completed successfully for project: MERIA
+[2026-01-14 10:13:08] [INFO] New project added: GFIELD
+[2026-01-14 10:13:50] [INFO] Creating scheduled task: GFIELD_Schedule
+[2026-01-14 10:13:50] [INFO] [SUCCESS] Scheduled task created: GFIELD_Schedule
+[2026-01-14 10:15:02] [INFO] [MERIA] Starting workflow for project: MERIA
+[2026-01-14 10:15:02] [INFO] [MERIA] Step 1: Running FME Workspace
+[2026-01-14 10:15:02] [INFO] [MERIA] Starting FME workspace: MERIA.fmw
+[2026-01-14 10:15:28] [INFO] [MERIA] [SUCCESS] FME workspace completed successfully: MERIA.fmw
+[2026-01-14 10:15:28] [INFO] [MERIA] Step 2: Converting GDB to FileGDB 9.3
+[2026-01-14 10:15:28] [INFO] [MERIA] Converting GDB to 9.3 format: MERIA_2026_01_14_10_15_93.gdb
+[2026-01-14 10:15:28] [INFO] [MERIA] Using ArcMap Python: C:\Python27\ArcGIS10.1\python.exe
+[2026-01-14 10:15:28] [INFO] [MERIA] Converting to FileGDB 9.3 with ArcPy...
+[2026-01-14 10:15:38] [INFO] [MERIA] [ArcPy] Starting ArcPy conversion...
+[2026-01-14 10:15:38] [INFO] [MERIA] [ArcPy] Input: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA\output.gdb
+[2026-01-14 10:15:38] [INFO] [MERIA] [ArcPy] Output: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA\MERIA_2026_01_14_10_15_93.gdb
+[2026-01-14 10:15:38] [INFO] [MERIA] [ArcPy] Creating FileGDB 9.3...
+[2026-01-14 10:15:38] [INFO] [MERIA] [ArcPy] Copying feature class: NAPR_MUN_SYNC_GDATAS
+[2026-01-14 10:15:38] [INFO] [MERIA] [ArcPy] SUCCESS: GDB converted to 9.3 format
+[2026-01-14 10:15:38] [INFO] [MERIA] [SUCCESS] GDB converted to 9.3: MERIA_2026_01_14_10_15_93.gdb
+[2026-01-14 10:15:38] [INFO] [MERIA] Step 3: Creating index file
+[2026-01-14 10:15:38] [INFO] [MERIA] Creating index file: created_93_database.txt
+[2026-01-14 10:15:38] [INFO] [MERIA] [SUCCESS] Index file created: created_93_database.txt
+[2026-01-14 10:15:38] [INFO] [MERIA] Step 4: Copying to destination
+[2026-01-14 10:15:38] [INFO] [MERIA] Copying GDB: MERIA_2026_01_14_10_15_93.gdb
+[2026-01-14 10:15:40] [INFO] [MERIA] [SUCCESS] GDB copied successfully: MERIA_2026_01_14_10_15_93.gdb
+[2026-01-14 10:15:40] [INFO] [MERIA] Copying file: created_93_database.txt
+[2026-01-14 10:15:40] [INFO] [MERIA] [SUCCESS] File copied: created_93_database.txt
+[2026-01-14 10:15:40] [INFO] [MERIA] Step 5: Deleting original output.gdb
+[2026-01-14 10:15:40] [INFO] [MERIA] Deleting GDB: output.gdb
+[2026-01-14 10:15:40] [INFO] [MERIA] [SUCCESS] Deleted GDB: output.gdb
+[2026-01-14 10:15:40] [INFO] [MERIA] Step 6: Cleaning up old data
+[2026-01-14 10:15:40] [INFO] [MERIA] Cleaning up data older than 2 days in: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA
+[2026-01-14 10:15:40] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 10:15:40] [INFO] [MERIA] Cleaning up data older than 2 days in: \\fs-01.napr.local\regionebi\melano\!!MERIA
+[2026-01-14 10:15:40] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 10:15:40] [INFO] [MERIA] [SUCCESS] Workflow completed successfully for project: MERIA
+[2026-01-14 10:18:32] [INFO] New project added: REGFIELD
+[2026-01-14 10:20:38] [INFO] Creating scheduled task: REGFIELD_Schedule
+[2026-01-14 10:20:38] [INFO]   Every 60 minutes from 8:00 to 20:00
+[2026-01-14 10:20:38] [INFO] [SUCCESS] Scheduled task created: REGFIELD_Schedule
+[2026-01-14 10:24:11] [INFO] New project added: NAPRSH
+[2026-01-14 10:25:24] [INFO] Creating scheduled task: NAPRSH_Schedule
+[2026-01-14 10:25:24] [INFO]   Every 120 minutes from 7:00 to 20:00
+[2026-01-14 10:25:24] [INFO] [SUCCESS] Scheduled task created: NAPRSH_Schedule
+[2026-01-14 10:30:02] [INFO] [MERIA] Starting workflow for project: MERIA
+[2026-01-14 10:30:02] [INFO] [MERIA] Step 1: Running FME Workspace
+[2026-01-14 10:30:02] [INFO] [MERIA] Starting FME workspace: MERIA.fmw
+[2026-01-14 10:30:27] [INFO] [MERIA] [SUCCESS] FME workspace completed successfully: MERIA.fmw
+[2026-01-14 10:30:27] [INFO] [MERIA] Step 2: Converting GDB to FileGDB 9.3
+[2026-01-14 10:30:27] [INFO] [MERIA] Converting GDB to 9.3 format: MERIA_2026_01_14_10_30_93.gdb
+[2026-01-14 10:30:27] [INFO] [MERIA] Using ArcMap Python: C:\Python27\ArcGIS10.1\python.exe
+[2026-01-14 10:30:27] [INFO] [MERIA] Converting to FileGDB 9.3 with ArcPy...
+[2026-01-14 10:30:37] [INFO] [MERIA] [ArcPy] Starting ArcPy conversion...
+[2026-01-14 10:30:37] [INFO] [MERIA] [ArcPy] Input: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA\output.gdb
+[2026-01-14 10:30:37] [INFO] [MERIA] [ArcPy] Output: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA\MERIA_2026_01_14_10_30_93.gdb
+[2026-01-14 10:30:37] [INFO] [MERIA] [ArcPy] Creating FileGDB 9.3...
+[2026-01-14 10:30:37] [INFO] [MERIA] [ArcPy] Copying feature class: NAPR_MUN_SYNC_GDATAS
+[2026-01-14 10:30:37] [INFO] [MERIA] [ArcPy] SUCCESS: GDB converted to 9.3 format
+[2026-01-14 10:30:37] [INFO] [MERIA] [SUCCESS] GDB converted to 9.3: MERIA_2026_01_14_10_30_93.gdb
+[2026-01-14 10:30:37] [INFO] [MERIA] Step 3: Creating index file
+[2026-01-14 10:30:37] [INFO] [MERIA] Creating index file: created_93_database.txt
+[2026-01-14 10:30:37] [INFO] [MERIA] [SUCCESS] Index file created: created_93_database.txt
+[2026-01-14 10:30:37] [INFO] [MERIA] Step 4: Copying to destination
+[2026-01-14 10:30:37] [INFO] [MERIA] Copying GDB: MERIA_2026_01_14_10_30_93.gdb
+[2026-01-14 10:30:38] [INFO] [MERIA] [SUCCESS] GDB copied successfully: MERIA_2026_01_14_10_30_93.gdb
+[2026-01-14 10:30:38] [INFO] [MERIA] Copying file: created_93_database.txt
+[2026-01-14 10:30:38] [INFO] [MERIA] [SUCCESS] File copied: created_93_database.txt
+[2026-01-14 10:30:38] [INFO] [MERIA] Step 5: Deleting original output.gdb
+[2026-01-14 10:30:38] [INFO] [MERIA] Deleting GDB: output.gdb
+[2026-01-14 10:30:38] [INFO] [MERIA] [SUCCESS] Deleted GDB: output.gdb
+[2026-01-14 10:30:38] [INFO] [MERIA] Step 6: Cleaning up old data
+[2026-01-14 10:30:38] [INFO] [MERIA] Cleaning up data older than 2 days in: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA
+[2026-01-14 10:30:38] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 10:30:39] [INFO] [MERIA] Cleaning up data older than 2 days in: \\fs-01.napr.local\regionebi\melano\!!MERIA
+[2026-01-14 10:30:39] [INFO] [MERIA] [SUCCESS] Cleanup complete. Deleted 0 items
+[2026-01-14 10:30:39] [INFO] [MERIA] [SUCCESS] Workflow completed successfully for project: MERIA
+[2026-01-14 10:30:55] [INFO] New project added: REGFIELDALL
+[2026-01-14 10:31:37] [INFO] Creating scheduled task: REGFIELDALL_Schedule
+[2026-01-14 10:31:37] [INFO] [SUCCESS] Scheduled task created: REGFIELDALL_Schedule
+[2026-01-14 10:33:59] [INFO] Deleting scheduled task: MERIA_Schedule
+[2026-01-14 10:33:59] [INFO] [SUCCESS] Scheduled task deleted: MERIA_Schedule
+[2026-01-14 10:34:49] [INFO] Creating scheduled task: MERIA_Schedule
+[2026-01-14 10:34:49] [INFO] [SUCCESS] Scheduled task created: MERIA_Schedule
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Cleaning up data older than 2 days in: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\MERIA
+[2026-01-14 10:42:09] [INFO] [SUCCESS] Cleanup complete. Would delete 0 items
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Cleaning up data older than 2 days in: \\fs-01.napr.local\regionebi\melano\!!MERIA
+[2026-01-14 10:42:09] [INFO] [SUCCESS] Cleanup complete. Would delete 0 items
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Cleaning up data older than 2 days in: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\GFIELD
+[2026-01-14 10:42:09] [INFO] [SUCCESS] Cleanup complete. Would delete 0 items
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Cleaning up data older than 2 days in: \\fs-01.napr.local\regionebi\melano\!!_NakveTi_Shenoba_paketis_mixedviT
+[2026-01-14 10:42:09] [INFO] [SUCCESS] Cleanup complete. Would delete 0 items
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Cleaning up data older than 2 days in: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\REGFIELD
+[2026-01-14 10:42:09] [INFO] [SUCCESS] Cleanup complete. Would delete 0 items
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Cleaning up data older than 2 days in: \\fs-01.napr.local\regionebi\melano\2022++\layer_for_azomvebi
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: REGFIELD_2026-01-11_11-29_93.gdb (age: 3.0 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: REGFIELD_2026-01-11_12-29_93.gdb (age: 2.9 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: REGFIELD_2026-01-11_13-28_93.gdb (age: 2.9 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: REGFIELD_2026-01-11_14-29_93.gdb (age: 2.8 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: REGFIELD_2026-01-11_15-29_93.gdb (age: 2.8 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: REGFIELD_2026-01-11_16-28_93.gdb (age: 2.8 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: REGFIELD_2026-01-11_17-29_93.gdb (age: 2.7 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: REGFIELD_2026-01-11_18-29_93.gdb (age: 2.7 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: REGFIELD_2026-01-11_19-29_93.gdb (age: 2.6 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: REGFIELD_2026-01-11_20-29_93.gdb (age: 2.6 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: REGFIELD_2026-01-11_21-29_93.gdb (age: 2.0 days)
+[2026-01-14 10:42:09] [INFO] [SUCCESS] Cleanup complete. Would delete 11 items
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Cleaning up data older than 2 days in: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\NAPRSH
+[2026-01-14 10:42:09] [INFO] [SUCCESS] Cleanup complete. Would delete 0 items
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Cleaning up data older than 2 days in: \\fs-01.napr.local\regionebi\melano\2022++\layer
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: NAPRSH_2026-01-09_10-41_93.gdb (age: 2.9 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: NAPRSH_2026-01-11_12-41_93.gdb (age: 2.9 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: NAPRSH_2026-01-11_14-41_93.gdb (age: 2.8 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: NAPRSH_2026-01-11_16-41_93.gdb (age: 2.7 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: NAPRSH_2026-01-11_18-41_93.gdb (age: 2.7 days)
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Would delete: NAPRSH_2026-01-11_20-41_93.gdb (age: 2.0 days)
+[2026-01-14 10:42:09] [INFO] [SUCCESS] Cleanup complete. Would delete 6 items
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Cleaning up data older than 2 days in: C:\Users\ISARJVELADZE\OneDrive\Desktop\MAIN_FME_PROJECTS\PROJECTS\REGFIELDALL
+[2026-01-14 10:42:09] [INFO] [SUCCESS] Cleanup complete. Would delete 0 items
+[2026-01-14 10:42:09] [INFO] [DRY RUN] Cleaning up data older than 2 days in: \\fs-01.napr.local\regionebi\melano\2022++\layer_for_azomvebi_ALL
+[2026-01-14 10:42:09] [INFO] [SUCCESS] Cleanup complete. Would delete 0 items

@@ -1,0 +1,97 @@
+{
+  "projects": [
+    {
+      "project_name": "MERIA",
+      "prefix": "MERIA",
+      "fme_workspace_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\MERIA\\MERIA.fmw",
+      "output_gdb_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\MERIA",
+      "converted_gdb_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\MERIA",
+      "copy_destination_path": "\\\\fs-01.napr.local\\regionebi\\melano\\!!MERIA",
+      "enabled": true,
+      "created_at": "2026-01-14T08:59:48.305999",
+      "schedule": {
+        "type": "DAILY",
+        "start_time": "08:30",
+        "interval": 1,
+        "task_name": "MERIA_Schedule"
+      }
+    },
+    {
+      "project_name": "GFIELD",
+      "prefix": "GFIELD",
+      "fme_workspace_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\GFIELD\\GFIELD_202.fmw",
+      "output_gdb_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\GFIELD",
+      "converted_gdb_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\GFIELD",
+      "copy_destination_path": "\\\\fs-01.napr.local\\regionebi\\melano\\!!_NakveTi_Shenoba_paketis_mixedviT",
+      "enabled": true,
+      "created_at": "2026-01-14T10:13:08.392251",
+      "schedule": {
+        "type": "DAILY",
+        "start_time": "06:00",
+        "interval": 1,
+        "task_name": "GFIELD_Schedule"
+      }
+    },
+    {
+      "project_name": "REGFIELD",
+      "prefix": "REGFIELD",
+      "fme_workspace_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\REGFIELD\\REGFIELD.fmw",
+      "output_gdb_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\REGFIELD",
+      "converted_gdb_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\REGFIELD",
+      "copy_destination_path": "\\\\fs-01.napr.local\\regionebi\\melano\\2022++\\layer_for_azomvebi",
+      "enabled": true,
+      "created_at": "2026-01-14T10:18:32.841762",
+      "schedule": {
+        "type": "REPEAT",
+        "interval_hours": 1,
+        "interval_minutes": 0,
+        "total_minutes": 60,
+        "start_hour": "08",
+        "end_hour": "20",
+        "task_name": "REGFIELD_Schedule"
+      }
+    },
+    {
+      "project_name": "NAPRSH",
+      "prefix": "NAPRSH",
+      "fme_workspace_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\NAPRSH\\NAPRSH.fmw",
+      "output_gdb_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\NAPRSH",
+      "converted_gdb_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\NAPRSH",
+      "copy_destination_path": "\\\\fs-01.napr.local\\regionebi\\melano\\2022++\\layer",
+      "enabled": true,
+      "created_at": "2026-01-14T10:24:11.051338",
+      "schedule": {
+        "type": "REPEAT",
+        "interval_hours": 2,
+        "interval_minutes": 0,
+        "total_minutes": 120,
+        "start_hour": "07",
+        "end_hour": "20",
+        "task_name": "NAPRSH_Schedule"
+      }
+    },
+    {
+      "project_name": "REGFIELDALL",
+      "prefix": "REGFIELDALL",
+      "fme_workspace_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\REGFIELDALL\\REGFIELDALL.fmw",
+      "output_gdb_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\REGFIELDALL",
+      "converted_gdb_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS\\REGFIELDALL",
+      "copy_destination_path": "\\\\fs-01.napr.local\\regionebi\\melano\\2022++\\layer_for_azomvebi_ALL",
+      "enabled": true,
+      "created_at": "2026-01-14T10:30:55.927672",
+      "schedule": {
+        "type": "DAILY",
+        "start_time": "02:00",
+        "interval": 1,
+        "task_name": "REGFIELDALL_Schedule"
+      }
+    }
+  ],
+  "global_settings": {
+    "cleanup_days": 2,
+    "fme_executable": "fme.exe",
+    "log_level": "INFO",
+    "projects_base_path": "C:\\Users\\ISARJVELADZE\\OneDrive\\Desktop\\MAIN_FME_PROJECTS\\PROJECTS",
+    "arcmap_python_path": "C:\\Python27\\ArcGIS10.1\\python.exe"
+  }
+}

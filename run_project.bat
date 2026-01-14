@@ -1,78 +1,35 @@
 @echo off
-REM ============================================================================
-REM FME Runner - Quick Run Specific Project
-REM ============================================================================
-REM Usage: run_project.bat PROJECT_NAME
-REM Example: run_project.bat MERIA
-REM ============================================================================
+REM FME Workflow Manager - Run Specific Project
+REM Usage: run_project.bat <project_name>
 
-SETLOCAL EnableDelayedExpansion
+cd /d "%~dp0"
 
-SET SCRIPT_DIR=%~dp0
-SET ENV_PATH=%SCRIPT_DIR%env
+set PROJECT_NAME=%1
 
-REM Check if project name provided
-IF "%~1"=="" (
-    echo ============================================================================
-    echo FME PROJECT RUNNER
-    echo ============================================================================
-    echo.
-    echo Usage: run_project.bat PROJECT_NAME
-    echo.
-    echo Available projects:
-    IF EXIST "%SCRIPT_DIR%PROJECTS" (
-        for /D %%d in ("%SCRIPT_DIR%PROJECTS\*") do (
-            IF EXIST "%%d\FME_PROJ\*.fmw" (
-                echo   - %%~nxd
-            )
-        )
-    ) ELSE (
-        echo   No projects folder found.
-        echo   Run control_panel.bat first to setup.
-    )
-    echo.
-    pause
+if "%PROJECT_NAME%"=="" (
+    echo ERROR: Project name required
     exit /b 1
 )
 
-SET PROJECT_NAME=%~1
+REM Find conda installation
+set CONDA_PATH=
+if exist "%USERPROFILE%\anaconda3\Scripts\activate.bat" set CONDA_PATH=%USERPROFILE%\anaconda3
+if exist "%USERPROFILE%\miniconda3\Scripts\activate.bat" set CONDA_PATH=%USERPROFILE%\miniconda3
+if exist "%LOCALAPPDATA%\anaconda3\Scripts\activate.bat" set CONDA_PATH=%LOCALAPPDATA%\anaconda3
+if exist "%LOCALAPPDATA%\miniconda3\Scripts\activate.bat" set CONDA_PATH=%LOCALAPPDATA%\miniconda3
+if exist "C:\anaconda3\Scripts\activate.bat" set CONDA_PATH=C:\anaconda3
+if exist "C:\miniconda3\Scripts\activate.bat" set CONDA_PATH=C:\miniconda3
+if exist "C:\ProgramData\anaconda3\Scripts\activate.bat" set CONDA_PATH=C:\ProgramData\anaconda3
+if exist "C:\ProgramData\miniconda3\Scripts\activate.bat" set CONDA_PATH=C:\ProgramData\miniconda3
 
-echo ============================================================================
-echo Running Project: %PROJECT_NAME%
-echo Started: %DATE% %TIME%
-echo ============================================================================
-echo.
-
-REM Find conda
-SET CONDA_BAT=
-IF EXIST "%USERPROFILE%\miniconda3\condabin\conda.bat" SET CONDA_BAT=%USERPROFILE%\miniconda3\condabin\conda.bat
-IF EXIST "%USERPROFILE%\anaconda3\condabin\conda.bat" SET CONDA_BAT=%USERPROFILE%\anaconda3\condabin\conda.bat
-IF EXIST "C:\ProgramData\miniconda3\condabin\conda.bat" SET CONDA_BAT=C:\ProgramData\miniconda3\condabin\conda.bat
-IF EXIST "C:\ProgramData\anaconda3\condabin\conda.bat" SET CONDA_BAT=C:\ProgramData\anaconda3\condabin\conda.bat
-IF EXIST "%LOCALAPPDATA%\miniconda3\condabin\conda.bat" SET CONDA_BAT=%LOCALAPPDATA%\miniconda3\condabin\conda.bat
-IF EXIST "%LOCALAPPDATA%\anaconda3\condabin\conda.bat" SET CONDA_BAT=%LOCALAPPDATA%\anaconda3\condabin\conda.bat
-
-IF "%CONDA_BAT%"=="" (
-    echo ERROR: Conda not found.
-    pause
+if "%CONDA_PATH%"=="" (
+    echo ERROR: Conda not found >> logs\scheduler_errors.log
     exit /b 1
 )
 
-REM Initialize and activate
-call "%CONDA_BAT%" activate base
-call conda activate "%ENV_PATH%"
+call "%CONDA_PATH%\Scripts\activate.bat" "%CONDA_PATH%"
+call conda activate fme_workflow
 
-REM Run project
-cd /d "%SCRIPT_DIR%"
-python project_manager.py --base "%SCRIPT_DIR%" --run "%PROJECT_NAME%"
+python fme_manager.py --run-project %PROJECT_NAME% --silent
 
-SET EXIT_CODE=%ERRORLEVEL%
-
-call conda deactivate
-
-echo.
-echo ============================================================================
-echo Finished: %DATE% %TIME%
-echo ============================================================================
-
-exit /b %EXIT_CODE%
+exit /b %ERRORLEVEL%
